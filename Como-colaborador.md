@@ -1,1 +1,1 @@
-[Código de conducta](https://es.wikipedia.org/wiki/C%C3%B3digo_de_conducta_de_empresa)Para contribuir con ChakraCore, primero lea las Pautas y el [Código de conducta] .
+[Código de conducta](https://es.wikipedia.org/wiki/C%C3%B3digo_de_conducta_de_empresa)Para contribuir con ChakraCore, primero lea las Pautas y el [Código de conducta](https://es.wikipedia.org/wiki/C%C3%B3digo_de_conducta_de_empresa).
