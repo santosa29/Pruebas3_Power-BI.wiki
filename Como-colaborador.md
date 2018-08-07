@@ -1,1 +1,1 @@
-Para contribuir con ChakraCore, primero lea las Pautas y el [Código de conducta](https://es.wikipedia.org/wiki/C%C3%B3digo_de_conducta_de_empresa).
+Para contribuir con ChakraCore, primero lea las [Pautas](https://github.com/santosa29/Pruebas3_Power-BI/wiki/C%C3%B3digo-contribuyente) y el [Código de conducta](https://es.wikipedia.org/wiki/C%C3%B3digo_de_conducta_de_empresa).
