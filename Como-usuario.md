@@ -1,1 +1,1 @@
-Para incrustar ChakraCore en sus aplicaciones, puede comenzar leyendo la documentación Incrustar ChakraCore .
+Para incrustar ChakraCore en sus aplicaciones, puede comenzar leyendo la documentación [Incrustar ChakraCore](https://github.com/santosa29/Pruebas3_Power-BI/wiki/Incrustar-ChakraCore) .
