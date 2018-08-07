@@ -1,0 +1,1 @@
+Para contribuir con ChakraCore, primero lea las Pautas y el Código de conducta .
